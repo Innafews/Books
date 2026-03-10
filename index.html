@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>在线图书管理系统</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>在线图书管理系统</h1>
+        <nav>
+            <a href="index.html">书籍列表</a>
+            <a href="add.html">添加书籍</a>
+            <a href="import-export.html">导入/导出</a>
+        </nav>
+    </header>
+    <main>
+        <section id="search-section">
+            <input type="text" id="search-input" placeholder="搜索标题或作者...">
+            <select id="sort-select">
+                <option value="title-asc">按标题升序</option>
+                <option value="title-desc">按标题降序</option>
+                <option value="year-asc">按年份升序</option>
+                <option value="year-desc">按年份降序</option>
+            </select>
+        </section>
+        <section id="book-list"></section>
+        <section id="pagination">
+            <button id="prev-page">上一页</button>
+            <span id="page-info"></span>
+            <button id="next-page">下一页</button>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 在线图书管理系统</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

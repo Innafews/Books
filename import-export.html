@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>导入/导出数据</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>在线图书管理系统</h1>
+        <nav>
+            <a href="index.html">书籍列表</a>
+            <a href="add.html">添加书籍</a>
+            <a href="import-export.html">导入/导出</a>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <button id="export-btn">导出书籍数据 (JSON)</button>
+            <input type="file" id="import-file" accept=".json">
+            <button id="import-btn">导入书籍数据</button>
+            <p id="import-status"></p>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 在线图书管理系统</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
